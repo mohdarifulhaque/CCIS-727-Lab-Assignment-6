@@ -1,0 +1,15 @@
+metric,P=4 (4×4),P=8 (8×8)
+patch tokens N,64,16
+total tokens L,65,17
+L² scores per head per layer,4225,289
+patch projection,"Linear(48→64): 3,136","Linear(192→64): 12,352"
+positional embedding,"(1,65,64): 4,160","(1,17,64): 1,088"
+total parameters,"75,082","81,226"
+final val accuracy,0.3880,0.3665
+final val loss,1.6398,1.7294
+final train accuracy (running),0.3909,0.3616
+training runtime (s),63.7,15.0
+total runtime incl. validation (s),66.1,15.7
+ms per train step (batch 64),90.3,19.4
+M MACs per image (forward),5.54,1.39
+fixed-8 correct,1,2

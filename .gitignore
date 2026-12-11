@@ -1,0 +1,14 @@
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*.zip
+*.pt
+*.pth
+# lecture PDFs and instructions are course material, not part of the submission
+VisionTransformers_Details.pdf
+visiontransformers.pdf
+instructions.rtf
